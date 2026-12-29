@@ -23,12 +23,16 @@ while True:
     else:
         print("Too low try again")
         print()
-
-# ans = input("Would you like to play again?(Y/N)").lower()
-# if ans == y:
     
-# else:
-#     print("Thanks for playing my game ")    
+    if count_trys == 7:
+        print("Sorry you run out of tries")
+        break
+
+ans = input("Would you like to play again?(Y/N)").lower()
+if ans == y:
+    continue
+else:
+print("Thanks for playing my game ")    
 
 
 
